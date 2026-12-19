@@ -62,13 +62,18 @@ body {
 
 .object {
     position: absolute;
-    width: 25px;
-    height: 25px;
+    width: 80px;
+    height: 80px;
     background-image: url(assets/bpPigeon.png);
     background-size: 25px;
     background-repeat: no-repeat;
     background-position: center;
-    border-radius: 40%
+    border-radius: 40%;
+    transition: background-size 0.3s;
+}
+
+.object.big {
+    background-size: 80px;
 }
 
 #website {

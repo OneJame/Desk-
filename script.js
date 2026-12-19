@@ -1,3 +1,8 @@
+const website = document.querySelector("#website")
+const bot = document.querySelector("#bot")
+const shader = document.querySelector("#shader")
+const keyboard = document.querySelector("#keyboard")
+
 dragElement(document.getElementById("magnifying-glass"));
 
 function dragElement(elmnt) {
@@ -47,6 +52,35 @@ function dragElement(elmnt) {
         if (legalX) {
             elmnt.style.left = (elmnt.offsetLeft - pos1) + "px";
         }
+
+
+        if (elmnt.offsetTop <= 60 && elmnt.offsetLeft <= 70) {
+            website.classList.add("big")
+        } else {
+            website.classList.remove("big")
+        }
+
+        if (elmnt.offsetTop >= 250 && elmnt.offsetLeft <= 90) {
+            bot.classList.add("big")
+        } else {
+            bot.classList.remove("big")
+        }
+
+        if (elmnt.offsetTop <= 70 && elmnt.offsetLeft >= 525) {
+            shader.classList.add("big")
+        } else {
+            shader.classList.remove("big")
+        }
+
+        if (elmnt.offsetTop <= 270 && elmnt.offsetTop >= 190 && elmnt.offsetLeft >= 540) {
+            keyboard.classList.add("big")
+        } else {
+            keyboard.classList.remove("big")
+        }
+
+        console.clear()
+        console.log(elmnt.style.top)
+        console.log(elmnt.style.left)
     }
 
     function closeDragElement() {
@@ -54,3 +88,5 @@ function dragElement(elmnt) {
         document.onmousemove = null;
     }
 }
+
+
