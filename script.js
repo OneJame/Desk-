@@ -4,6 +4,8 @@ const shader = document.querySelector("#shader")
 const keyboard = document.querySelector("#keyboard")
 const stage = document.querySelector(".stage")
 
+const webBtn = document.querySelector(".website-button")
+
 dragElement(document.getElementById("magnifying-glass"));
 
 function dragElement(elmnt) {
@@ -98,4 +100,6 @@ function dragElement(elmnt) {
     }
 }
 
-
+function redirect(site) {
+    window.location.href = site;
+}
