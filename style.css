@@ -47,7 +47,7 @@ body {
     z-index: 10;
 }
 
-.magnifying-glass::after {
+.handle {
     content: "";
     position: absolute;
     top: 70px;
@@ -62,15 +62,32 @@ body {
 
 .object {
     position: absolute;
-    width: 80px;
-    height: 80px;
+    width: 25px;
+    height: 25px;
     background-image: url(assets/bpPigeon.png);
     background-size: 25px;
     background-repeat: no-repeat;
     background-position: center;
+    border-radius: 40%
 }
 
 #website {
     top: 40px;
     left: 40px;
+}
+
+#bot {
+    top: 290px;
+    left: 60px;
+}
+
+#shader {
+
+    top: 40px;
+    left: 560px;
+}
+
+#keyboard {
+    top: 240px;
+    left: 590px;
 }
