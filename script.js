@@ -2,6 +2,7 @@ const website = document.querySelector("#website")
 const bot = document.querySelector("#bot")
 const shader = document.querySelector("#shader")
 const keyboard = document.querySelector("#keyboard")
+const stage = document.querySelector(".stage")
 
 dragElement(document.getElementById("magnifying-glass"));
 
@@ -56,26 +57,34 @@ function dragElement(elmnt) {
 
         if (elmnt.offsetTop <= 60 && elmnt.offsetLeft <= 70) {
             website.classList.add("big")
+            stage.classList.add("open-website")
         } else {
             website.classList.remove("big")
+            stage.classList.remove("open-website")
         }
 
         if (elmnt.offsetTop >= 250 && elmnt.offsetLeft <= 90) {
             bot.classList.add("big")
+            stage.classList.add("open-bot")
         } else {
             bot.classList.remove("big")
+            stage.classList.remove("open-bot")
         }
 
         if (elmnt.offsetTop <= 70 && elmnt.offsetLeft >= 525) {
             shader.classList.add("big")
+            stage.classList.add("open-shader")
         } else {
             shader.classList.remove("big")
+            stage.classList.remove("open-shader")
         }
 
         if (elmnt.offsetTop <= 270 && elmnt.offsetTop >= 190 && elmnt.offsetLeft >= 540) {
             keyboard.classList.add("big")
+            stage.classList.add("open-keyboard")
         } else {
             keyboard.classList.remove("big")
+            stage.classList.remove("open-keyboard")
         }
 
         console.clear()
